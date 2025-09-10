@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITMS - Student Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700@display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <!-- Profile Box -->
+      <div class="profile-box">
+        <div class="profile-pic">
+          <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/vK0FBxTVDS.svg" alt="Profile Icon">
+        </div>
+        <div class="profile-info">
+          <h3 class="profile-name">Aine Mark</h3>
+          <p class="profile-degree">Bachelor of<br>Petroleum<br>Engineering</p>
+        </div>
+      </div>
+
+      <!-- Navigation Menu -->
+      <nav class="sidebar-nav">
+        <ul class="nav-list">
+          <li class="nav-item active" data-section="dashboard">
+            <a href="#" class="nav-link">ongoing</a>
+          </li>
+          <li class="nav-item" data-section="openings">
+            <a href="#" class="nav-link">openings</a>
+          </li>
+          <li class="nav-item" data-section="apply">
+            <a href="#" class="nav-link">apply now</a>
+          </li>
+          <li class="nav-item" data-section="applications">
+            <a href="#" class="nav-link">applications</a>
+          </li>
+          <li class="nav-item" data-section="companies">
+            <a href="#" class="nav-link">companies</a>
+          </li>
+          <li class="nav-item" data-section="faculty">
+            <a href="#" class="nav-link">faculty</a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Title Bar -->
+      <header class="title-bar">
+        <div class="title-content">
+          <h1 class="main-title">ITMS</h1>
+          <p class="subtitle">industrial training management system</p>
+        </div>
+      </header>
+
+      <!-- Dashboard Section -->
+      <section id="dashboard" class="content-section active">
+        <div class="dashboard-grid">
+          <div class="dashboard-card">
+            <h3 class="card-title">ongoing</h3>
+            <p class="card-subtitle">the cocacola company</p>
+            <button class="card-arrow">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/utG6y8AQ22.svg" alt="Arrow">
+            </button>
+          </div>
+          
+          <div class="dashboard-card">
+            <h3 class="card-title">openings</h3>
+            <p class="card-subtitle">amazon and 10 others</p>
+            <button class="card-arrow">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/h32fmys7Q2.svg" alt="Arrow">
+            </button>
+          </div>
+          
+          <div class="dashboard-card">
+            <h3 class="card-title">applications</h3>
+            <p class="card-subtitle">no pending applications</p>
+            <button class="card-arrow">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/F5RXbuU5X4.svg" alt="Arrow">
+            </button>
+          </div>
+          
+          <div class="dashboard-card">
+            <h3 class="card-title">companies</h3>
+            <p class="card-subtitle">read about companies in your field</p>
+            <button class="card-arrow">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/zsBGbLjhuX.svg" alt="Arrow">
+            </button>
+          </div>
+          
+          <div class="dashboard-card">
+            <h3 class="card-title">apply now</h3>
+            <p class="card-subtitle">fill a quick form to apply</p>
+            <button class="card-arrow">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/rj9Rb0ssgQ.svg" alt="Arrow">
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ongoing Internship Section -->
+      <section id="ongoing" class="content-section">
+        <div class="internship-header">
+          <button class="back-btn">
+            <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/ALqD1N1XcQ.svg" alt="Back">
+          </button>
+          <div class="header-content">
+            <h1 class="page-title">ongoing internship</h1>
+            <p class="page-subtitle">last updated yesterday at 4:00 pm</p>
+          </div>
+        </div>
+
+        <div class="internship-details">
+          <div class="internship-title-card">
+            <h2 class="internship-title">June-July internship at The Cocacola Company supervised by Mr Dan Kamu</h2>
+          </div>
+
+          <div class="internship-info">
+            <div class="info-row">
+              <span class="info-label">Company name</span>
+              <span class="info-value">Cocacola</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">University Supervisor</span>
+              <span class="info-value">Dan Kamu</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Company Supervisor</span>
+              <span class="info-value">Omondi Ben</span>
+              <span class="info-label">contact</span>
+              <span class="info-value">0712345678</span>
+            </div>
+          </div>
+
+          <div class="logbook-section">
+            <div class="section-header">
+              <h3 class="section-title">logbook</h3>
+              <div class="date-controls">
+                <span class="date-label">from:</span>
+                <button class="date-btn">date</button>
+                <span class="date-label">to:</span>
+                <button class="date-btn">date</button>
+              </div>
+              <button class="edit-btn">edit</button>
+            </div>
+
+            <div class="logbook-entries">
+              <div class="logbook-entry">
+                <span class="entry-date">15th June 2024</span>
+                <span class="entry-text">participated in the repair of mains supply for the main tran...</span>
+              </div>
+              <div class="logbook-entry">
+                <span class="entry-date">14th June 2024</span>
+                <span class="entry-text">installed four new generators for the left and right wings o...</span>
+              </div>
+              <div class="logbook-entry">
+                <span class="entry-date">13th June 2024</span>
+                <span class="entry-text">Attended the monthly meeting with the top administration ...</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="file-uploads">
+            <div class="upload-section">
+              <h4 class="upload-title">report</h4>
+              <div class="upload-area">
+                <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/EiD2BbqWiM.svg" alt="File Icon" class="file-icon">
+                <p class="upload-text">drag files here or click to browse for pdf document of report</p>
+              </div>
+            </div>
+            
+            <div class="upload-section">
+              <h4 class="upload-title">acceptance letter</h4>
+              <div class="upload-area">
+                <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/GBWfyyuwqD.svg" alt="File Icon" class="file-icon">
+                <p class="upload-text">drag files here or click to browse for pdf document of acceptance letter</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Openings Section -->
+      <section id="openings" class="content-section">
+        <div class="section-header-main">
+          <button class="back-btn">
+            <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/NO2Ujnvbn3.svg" alt="Back">
+          </button>
+          <div class="header-content">
+            <h1 class="page-title">internship openings</h1>
+            <p class="page-subtitle">specifically those available in your current program</p>
+          </div>
+        </div>
+
+        <div class="openings-grid">
+          <div class="opening-card">
+            <h3 class="company-name">UMEME Uganda</h3>
+            <p class="opening-period">June - August 2025</p>
+            <p class="opening-positions">50 positions for Electrical Engineers</p>
+            <p class="opening-location">Kampala Uganda</p>
+            <div class="opening-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+
+          <div class="opening-card">
+            <h3 class="company-name">Airtel Uganda</h3>
+            <p class="opening-period">June - August 2025</p>
+            <p class="opening-positions">10 positions for Electrical Engineers</p>
+            <p class="opening-location">Mbarara Uganda</p>
+            <div class="opening-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+
+          <div class="opening-card">
+            <h3 class="company-name">K and K Ltd</h3>
+            <p class="opening-period">June - August 2025</p>
+            <p class="opening-positions">2 positions for Electrical Engineers</p>
+            <p class="opening-location">Masaka Uganda</p>
+            <div class="opening-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+
+          <div class="opening-card">
+            <h3 class="company-name">Mugume Electrical Solutions</h3>
+            <p class="opening-period">June - August 2025</p>
+            <p class="opening-positions">5 positions for Electrical Engineers</p>
+            <p class="opening-location">Kampala Uganda</p>
+            <div class="opening-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Applications Section -->
+      <section id="applications" class="content-section">
+        <div class="section-header-main">
+          <button class="back-btn">
+            <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/x8KmUUJfVJ.svg" alt="Back">
+          </button>
+          <div class="header-content">
+            <h1 class="page-title">applications</h1>
+            <p class="page-subtitle">applications you have submitted in the past</p>
+          </div>
+        </div>
+
+        <div class="applications-section">
+          <h2 class="section-heading">pending</h2>
+          <div class="application-card">
+            <div class="app-icon">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/2MCzDLT1wK.svg" alt="Clock Icon">
+            </div>
+            <h3 class="app-company">tesla</h3>
+            <p class="app-status">your application has been received</p>
+          </div>
+
+          <div class="application-card">
+            <div class="app-icon">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/6PWCQqXLaG.svg" alt="Clock Icon">
+            </div>
+            <h3 class="app-company">facebook</h3>
+            <p class="app-status">your application has been received</p>
+          </div>
+
+          <h2 class="section-heading">approved</h2>
+          <div class="application-card approved">
+            <div class="app-icon">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/c9MTwTQi2G.svg" alt="Trophy Icon">
+            </div>
+            <h3 class="app-company">google</h3>
+            <p class="app-status">you have been selected for this internship</p>
+          </div>
+
+          <div class="application-card approved">
+            <h3 class="app-company">google</h3>
+            <p class="app-status">you have been selected for this internship</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Companies Section -->
+      <section id="companies" class="content-section">
+        <div class="section-header-main">
+          <button class="back-btn">
+            <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/zEcMLkB5eu.svg" alt="Back">
+          </button>
+          <div class="header-content">
+            <h1 class="page-title">companies</h1>
+            <p class="page-subtitle">read about market movers in your field</p>
+          </div>
+        </div>
+
+        <p class="companies-intro">the following have been specifically selected for you because of the program you study</p>
+
+        <div class="companies-grid">
+          <div class="company-card">
+            <div class="company-icon">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/4BtfwGiDaQ.svg" alt="TikTok">
+            </div>
+            <h3 class="company-name">tiktok</h3>
+            <div class="company-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+
+          <div class="company-card">
+            <div class="company-icon">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/xxz3OUFEPc.svg" alt="Google">
+            </div>
+            <h3 class="company-name">google</h3>
+            <div class="company-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+
+          <div class="company-card">
+            <div class="company-icon">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/ajyESRdFUo.svg" alt="Facebook">
+            </div>
+            <h3 class="company-name">facebook</h3>
+            <div class="company-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+
+          <div class="company-card">
+            <div class="company-icon">
+              <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/h991qXZgLX.svg" alt="Tesla">
+            </div>
+            <h3 class="company-name">tesla</h3>
+            <div class="company-actions">
+              <button class="learn-more-btn">learn more</button>
+              <button class="apply-btn">apply now</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Faculty Section -->
+      <section id="faculty" class="content-section">
+        <div class="section-header-main">
+          <button class="back-btn">
+            <img src="https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-09-09/43UowLo0H8.svg" alt="Back">
+          </button>
+          <div class="header-content">
+            <h1 class="page-title">announcements</h1>
+            <p class="page-subtitle">important announcements from the faculty administration</p>
+          </div>
+        </div>
+
+        <div class="announcements">
+          <div class="announcement-card">
+            <div class="announcement-header">
+              <h3 class="announcer-name">Mukulu Marvin</h3>
+              <span class="announcer-title">Faculty Administrator</span>
+            </div>
+            <p class="announcement-text">Meeting for all students on Thursday 20th March in GFL01. at 2pm in the afternoon</p>
+          </div>
+
+          <div class="announcement-card">
+            <div class="announcement-header">
+              <h3 class="announcer-name">Mukulu Marvin</h3>
+              <span class="announcer-title">Faculty Administrator</span>
+            </div>
+            <p class="announcement-text">Meeting for all students on Thursday 20th March in GFL01. at 2pm in the afternoon</p>
+          </div>
+
+          <div class="announcement-card">
+            <div class="announcement-header">
+              <h3 class="announcer-name">Mukulu Marvin</h3>
+              <span class="announcer-title">Faculty Administrator</span>
+            </div>
+            <p class="announcement-text">Meeting for all students on Thursday 20th March in GFL01. at 2pm in the afternoon</p>
+          </div>
+
+          <div class="announcement-card">
+            <div class="announcement-header">
+              <h3 class="announcer-name">Mukulu Marvin</h3>
+              <span class="announcer-title">Faculty Administrator</span>
+            </div>
+            <p class="announcement-text">Meeting for all students on Thursday 20th March in GFL01. at 2pm in the afternoon</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
